@@ -37,6 +37,14 @@ Every contribution, no matter how small, makes a big difference.
 
 <br/>
 
+> [!WARNING]
+> **This repository is a fork.** It is a personal fork of [andreaprosseda/vimar-byme-plus-homeassistant](https://github.com/andreaprosseda/vimar-byme-plus-homeassistant), the original project created and maintained by Andrea Prosseda. All credit for the integration goes to the original author.
+> The rest of this README comes from the original repository: badges, HACS links, releases, issues and donation links all point to the upstream project. To install the official integration, report bugs or support the author, please use the [original repository](https://github.com/andreaprosseda/vimar-byme-plus-homeassistant).
+>
+> **Questo repository è un fork** personale di [andreaprosseda/vimar-byme-plus-homeassistant](https://github.com/andreaprosseda/vimar-byme-plus-homeassistant), il progetto originale creato e mantenuto da Andrea Prosseda, a cui va tutto il merito dell'integrazione. Il resto di questo README proviene dal repository originale: badge, link HACS, release, issue e donazioni rimandano al progetto upstream. Per installare l'integrazione ufficiale, segnalare bug o supportare l'autore, usa il [repository originale](https://github.com/andreaprosseda/vimar-byme-plus-homeassistant).
+
+<br/>
+
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
